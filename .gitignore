@@ -1,0 +1,3 @@
+# Yahoo fuel price proxies may not be redistributed. The workflows copy this
+# cache in from a private store; it must never be committed here.
+site-state/cache/fuels_daily/
