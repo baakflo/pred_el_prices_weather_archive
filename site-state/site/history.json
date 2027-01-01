@@ -23938,9 +23938,8 @@
   },
   {
    "day": "2027-01-01",
-   "mae": 29.43,
-   "naive_mae": 89.42,
-   "partial": 23,
+   "mae": 28.59,
+   "naive_mae": 87.04,
    "load_surrogate": true,
    "hours": [
     {
@@ -24061,20 +24060,20 @@
     {
      "t": "2027-01-01T23:00:00+00:00",
      "forecast": 68.2,
-     "actual": null
+     "actual": 77.3
     }
    ],
    "nets": {
-    "mae": 20.56,
-    "pinball": 7.99,
-    "cov80": 0.52,
-    "cov90": 0.65,
-    "cov98": 0.78,
-    "mae_qh": 21.09,
-    "pinball_qh": 8.14,
-    "cov80_qh": 0.52,
-    "cov90_qh": 0.61,
-    "cov98_qh": 0.77,
+    "mae": 19.85,
+    "pinball": 7.77,
+    "cov80": 0.54,
+    "cov90": 0.67,
+    "cov98": 0.79,
+    "mae_qh": 20.43,
+    "pinball_qh": 7.93,
+    "cov80_qh": 0.54,
+    "cov90_qh": 0.62,
+    "cov98_qh": 0.78,
     "load_surrogate": true,
     "t0_recal_days": 89,
     "hours": [
@@ -24340,7 +24339,7 @@
       "q90": 113.32,
       "q95": 121.85,
       "q99": 139.36,
-      "actual": null
+      "actual": 77.3
      }
     ]
    }
