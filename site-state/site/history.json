@@ -23941,9 +23941,8 @@
   },
   {
    "day": "2027-01-02",
-   "mae": 33.05,
-   "naive_mae": 50.18,
-   "partial": 23,
+   "mae": 33.49,
+   "naive_mae": 53.5,
    "load_surrogate": true,
    "hours": [
     {
@@ -24064,18 +24063,18 @@
     {
      "t": "2027-01-02T23:00:00+00:00",
      "forecast": 92.53,
-     "actual": null
+     "actual": 135.94
     }
    ],
    "nets": {
-    "mae": 21.7,
-    "pinball": 6.75,
-    "cov80": 0.78,
+    "mae": 21.37,
+    "pinball": 6.64,
+    "cov80": 0.79,
     "cov90": 0.96,
     "cov98": 1.0,
-    "mae_qh": 21.89,
-    "pinball_qh": 6.85,
-    "cov80_qh": 0.73,
+    "mae_qh": 21.55,
+    "pinball_qh": 6.73,
+    "cov80_qh": 0.74,
     "cov90_qh": 0.95,
     "cov98_qh": 1.0,
     "load_surrogate": true,
@@ -24343,7 +24342,7 @@
       "q90": 148.69,
       "q95": 156.98,
       "q99": 174.83,
-      "actual": null
+      "actual": 135.94
      }
     ]
    }
